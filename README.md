@@ -19,4 +19,6 @@
 - Adaptations : un seul script autonome, tests de transfert, impulsion centrée en 0,4, export des résultats et des six figures.
 
 ## Vérifications faites par le groupe
-[à compléter : ce que vous avez réellement relancé, recalculé à la main et contrôlé]
+Q6 refait à la main : centre 0,36 après deux pas avec mise à jour simultanée,
+  comparé au script.
+- Figures et tableaux relus : ordre ≈ 2, instabilité observée pour r ≈ 0,6 et ν ≈ 1,08.
