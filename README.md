@@ -3,12 +3,12 @@
 ## Membres et contributions
 | Membre | Programmation | Vérification | Analyse |
 |---|---|---|---|
-| MARANE Abdoul Fatao | [à compléter] | [à compléter] | [à compléter] |
-| SYLLA Charifatou | [à compléter] | [à compléter] | [à compléter] |
-| NTUMBA Lukunga Joseph | [à compléter] | [à compléter] | [à compléter] |
+| MARANE Abdoul Fatao | Exécution du script sous Scilab 2027.0.0 et génération des résultats (CSV, figures) |
+| SYLLA Charifatou | - |Vérification des résultats (comparaison avec le cours) | - |
+| NTUMBA Lukunga Joseph | - | - |Rédaction de l'analyse de convergence et de la conclusion  |
 
 ## Exécution
-- Version de Scilab utilisée par le groupe : [à compléter]
+- Version de Scilab utilisée par le groupe : Scilab 2027.0.0 (64 bits)
 - Commande (depuis le dossier du script) : `exec("TP_03_Differences_finies_complet.sce",-1)`
 - Sans interface graphique : définir `GRAPHIQUES=%f;` avant l'exécution.
 - Les CSV et figures sont écrits dans `resultats_TP03/`.
